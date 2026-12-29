@@ -76,6 +76,6 @@ Top-level propulsion control (`ControlPropulsion`) is decomposed into a strict s
 The behavioral and interface models are implemented in OpenModelica (`openmodelica/`) and verified via `Test_VCU_Vehicle.mo` across a 35 s multi-phase scenario covering Eco 2WD cruise, AWD climb, pivot steering, brake override, thermal derating, and `S7_FAULT` isolation.
 
 ### Repository Contents
-* `docs/sysml_v2/` — Modular SysML v2 textual models (`VCU_TypesAndPorts.sysml`, `VCU_Behavior.sysml`, `VCU_Requirements.sysml`, `VCU_Functions.sysml`).
-* `docs/images/` — Exported CATIA Magic SysML v2 diagrams.
-* `openmodelica/` — Modelica source models and verification testbench.
+* `docs/sysml_v2/` — SysML v2 Diagram (`VCU_TypesAndPorts.sysml`, `VCU_Behavior.sysml`, `VCU_Requirements.sysml`, `VCU_Functions.sysml`).
+* `docs/images/` — Evidence for verification.
+* `docs/openmodelica/` — Modelica source models and verification testbench.
